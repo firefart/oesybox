@@ -85,10 +85,10 @@ Currently defined functions:
 	time, timeout, top, tr, traceroute, traceroute6, true, truncate, ts,
 	tsort, tty, ttysize, tunctl, ubiattach, ubidetach, ubimkvol, ubirename,
 	ubirmvol, ubirsvol, ubiupdatevol, udhcpc, udhcpc6, udhcpd, udpsvd,
-	uevent, umount, uname, undwersansiebitte, unexpand, uniq, unix2dos,
-	unlink, unlzma, unshare, unxz, uptime, users, usleep, uudecode,
-	uuencode, uuidgen, vagleich, vconfig, vlock, vmstat, volname, w, wall,
-	watchdog, weniga, werbini, werhorcht, which, who, wobini, xargs, xxd,
-	xz, xzcat, yes, zcat, zcip, zoag, zoaga
+	uevent, uhttpd, umount, uname, undwersansiebitte, unexpand, uniq,
+	unix2dos, unlink, unlzma, unshare, unxz, uptime, users, usleep,
+	uudecode, uuencode, uuidgen, vagleich, vconfig, vlock, vmstat, volname,
+	w, wall, watchdog, weniga, werbini, werhorcht, which, who, wobini,
+	xargs, xxd, xz, xzcat, yes, zcat, zcip, zoag, zoaga
 
 ```
